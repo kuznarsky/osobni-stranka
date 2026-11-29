@@ -14,6 +14,7 @@ a u každého hash commitu, který ho opravil (najdete ho v `git log --oneline`)
 ## Nalezené problémy a jejich opravy
 
 | Problém | Jak jsem ho našel | Oprava (commit) | Kritérium WCAG |
+| --- | --- | --- | --- |
 | Chybějící styly pro skip link a viditelné zaměření (`:focus-visible`) | Test klávesnicí a kontrola CSS | `b9ee5f0` | 2.4.1, 2.4.7 |
 | Syntaktická chyba `bordex-box` a vodorovné přetečení při zvětšení | Validátor CSS a test přiblížení na 400 % | `2f7f149` | 1.4.10 |
 | Prázdný atribut `alt` u ilustračních obrázků projektů a chybějící `.container` | WAVE (Alerts) a ruční kontrola HTML | `d97b6d9` | 1.1.1 |
