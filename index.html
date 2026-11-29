@@ -4,6 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light dark">
+  <meta name="description" content="Osobní portfolio, přehled školních projektů a dovedností.">
   <title>Lukáš Kuzňarský – osobní stránka</title>
   <link rel="stylesheet" href="css/style.css">
 </head>
@@ -12,7 +13,7 @@
 
   <header class="site-header container">
     <h1>Lukáš Kuzňarský</h1>
-    <p>Student</p>
+    <p>Student střední školy se zájmem o vývoj softwaru</p>
     <nav aria-label="Hlavní navigace">
       <ul>
         <li><a href="#o-mne">O mně</a></li>
@@ -27,29 +28,30 @@
 
     <section id="o-mne" class="card" aria-labelledby="o-mne-nadpis">
       <h2 id="o-mne-nadpis">O mně</h2>
-      <!-- TODO: vložte fotku nebo obrázek do složky img/, odkomentujte řádek níže
-           a vyplňte výstižný alt (u čistě dekorativního obrázku alt prázdný):
-      -->
-      <img src="img/247314827.png" alt="Profil">
-      <p>Student střední školy s velmi málo projekty a malou schopností ve všech programovacích jazycích</p>
+      <img src="img/247314827.png" alt="Profilový obrázek">
+      <p>Jsem student střední školy a věnuji se základům programování i tvorbě webu. Nejvíce zkušeností mám s jazyky Java a C#, ve kterých vytvářím konzolové a školní aplikace.</p>
     </section>
 
     <section id="projekty" aria-labelledby="projekty-nadpis">
       <h2 id="projekty-nadpis">Projekty</h2>
-      <!-- TODO: alespoň tři položky, každá s obrázkem. Zkopírujte celý prvek article a upravte ho. -->
+     
       <article class="card">
-        <h3>Personal Finance Manager</h3>
-        <p>Školní projekt v Java na správu financí</p>
+        <h3><span lang="en">Personal Finance Manager</span></h3>
+        <p>Školní aplikace v jazyce Java pro evidenci příjmů, výdajů a přehled osobního rozpočtu.</p>
+        <p><strong>Technologie:</strong> Java</p>
         <img src="img/financi-gramotnost-aplikace_3.jpg" alt="Ilustrační ukázka obrazovky aplikace Personal Finance Manager">
       </article>
+
       <article class="card">
         <h3>Útěk z temné věže</h3>
-        <p>Hra v konzoli v Java</p>
+        <p>Textová adventura v příkazovém řádku napsaná v Javě.</p>
+        <p><strong>Technologie:</strong> Java</p>
         <img src="img/tint.jpg" alt="Ilustrační obrázek hry">
       </article>
       <article class="card">
         <h3>2026 Finance Manager</h3>
-        <p>Alternativní verze Personal Finance Manager</p>
+        <p>Přepracovaná verze správce financí zaměřená na přehlednější správu kategorií a snadnější ovládání.</p>
+        <p><strong>Technologie:</strong> Java</p>
         <img src="img/financi-gramotnost-aplikace_3.jpg" alt="Ilustrační ukázka obrazovky aplikace 2026 Finance Manager">
       </article>
     </section>
@@ -60,18 +62,26 @@
         <caption>Dovednost v programovacích jazycích</caption>
         <thead>
           <tr>
-            <th scope="col">Dovednost</th>
+            <th scope="col">Technologie</th>
             <th scope="col">Úroveň</th>
+            <th scope="col">Využití</th>
           </tr>
         </thead>
         <tbody>
           <tr>
-            <th scope="row">C#</th>
-            <td>2/10</td>
+            <th scope="row">Java</th>
+            <td>5/10</td>
+            <td>Konzolové a školní aplikace</td>
           </tr>
           <tr>
-            <th scope="row">Java</th>
-            <td>3/10</td>
+            <th scope="row">C#</th>
+            <td>5/10</td>
+            <td>Konzolové a školní aplikace</td>
+          </tr>
+          <tr>
+            <th scope="row">HTML &amp; CSS</th>
+            <td>5/10</td>
+            <td>Přístupné a responzivní webové stránky</td>
           </tr>
         </tbody>
       </table>
@@ -80,14 +90,13 @@
     <section id="kontakt" class="card" aria-labelledby="kontakt-nadpis">
       <h2 id="kontakt-nadpis">Kontakt</h2>
       <address>
-        <!-- TODO: e-mail jako odkaz (mailto:), případně město nebo odkaz na profil -->
         <p>E-mail: <a href="mailto:kuznarsky@spsejecna.cz">kuznarsky@spsejecna.cz</a></p>
       </address>
     </section>
 
   </main>
 
-  <footer>
+  <footer class="container">
     <p>© 2026 Lukáš Kuzňarský</p>
   </footer>
 </body>
