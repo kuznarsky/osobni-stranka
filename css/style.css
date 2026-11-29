@@ -272,5 +272,34 @@ table {
 }
 
 @media (forced-colors: active) {
-  /* TODO */
+  body {
+    background-color: Canvas;
+    color: CanvasText;
+  }
+
+  .card {
+    background-color: Canvas;
+    color: CanvasText;
+    border: 2px solid CanvasText;
+    box-shadow: none;
+  }
+
+  a {
+    color: LinkText;
+  }
+
+  a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible, select:focus-visible {
+    outline: 3px solid Highlight;
+    outline-offset: 2px;
+  }
+
+  button, input, textarea, select {
+    background-color: ButtonFace;
+    color: ButtonText;
+    border: 2px solid ButtonText;
+  }
+
+  table, th, td {
+    border: 1px solid CanvasText;
+  }
 }
