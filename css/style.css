@@ -2,12 +2,11 @@ html {
   box-sizing: border-box;
   scroll-behavior: smooth;
   max-width: 100%;
-  overflow-x: auto;
 }
 
 *, *::before, *::after {
-  box-sizing: bordex-box;
-  min-width: none;
+  box-sizing: border-box;
+  min-width: 0;
 }
 
 :root {
