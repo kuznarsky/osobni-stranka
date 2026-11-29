@@ -92,8 +92,13 @@ table {
 }
 
 .card {
-    animation: fadeIn 0.5s ease;
-    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  background-color: rgba(242, 242, 242, 0.85);
+  backdrop-filter: blur(8px);
+  border: 1px solid var(--border-color);
+  border-radius: 0.5rem;
+  padding: 1rem;
+  animation: fadeIn 0.5s ease;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
 .card:hover {
@@ -184,6 +189,10 @@ table {
     --border-color: #555555;
     --link-color: #80bfff;
   }
+
+  .card {
+    background-color: rgba(36, 36, 36, 0.85);
+  }
 }
 
 @media (prefers-contrast: more) {
@@ -256,7 +265,10 @@ table {
 }
 
 @media (prefers-reduced-transparency: reduce) {
-  /* TODO */
+  .card {
+    background-color: var(--surface-color);
+    backdrop-filter: none;
+  }
 }
 
 @media (forced-colors: active) {
