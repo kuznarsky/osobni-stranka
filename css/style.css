@@ -303,3 +303,24 @@ table {
     border: 1px solid CanvasText;
   }
 }
+
+@media (prefers-color-scheme: dark) and (prefers-contrast: more) {
+  :root {
+    --bg-color: #000000;
+    --text-color: #ffffff;
+    --surface-color: #000000;
+    --border-color: #ffffff;
+    --link-color: #ffff00;
+  }
+
+  .card {
+    background-color: #000000;
+    border: 2px solid #ffffff;
+  }
+
+  button, input, textarea, select {
+    background-color: #000000;
+    color: #ffffff;
+    border: 2px solid #ffffff;
+  }
+}
